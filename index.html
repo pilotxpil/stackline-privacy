@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 8, 2026</p>
+  <p>Last updated: November 28, 2026</p>
   <p>
     This policy applies to the Stackline games published by Pilotx
     (including Prism, Rift, and related titles under the
@@ -35,7 +35,9 @@
   <h2>What the games do</h2>
   <p>
     These are offline-first casual games. Progress, coins, themes, and settings
-    are stored locally on your device. There is no account and no sign-in.
+    are stored locally on your device. There is no account and no sign-in. The
+    only online play is in Cubemate, described under
+    <a href="#cubemate-online">Cubemate online play</a>.
   </p>
 
   <h2>Advertising</h2>
@@ -58,8 +60,9 @@
 
   <h2>Data we do not collect ourselves</h2>
   <p>
-    We do not operate our own analytics backend for these games. We do not
-    sell personal information. Game saves stay on the device unless you
+    We do not operate our own analytics backend for these games. The one
+    game server we run, for Cubemate online play, is used only to run matches.
+    We do not sell personal information. Game saves stay on the device unless you
     back up your device with a third-party service you choose.
   </p>
 
@@ -73,8 +76,9 @@
     families and is also intended for children age 6 and up. In Cubemate:
   </p>
   <ul>
-    <li>We do not knowingly collect personal information from children, and
-      the game has no account, chat, social features or location access.</li>
+    <li>We do not knowingly collect personal information from children. The
+      game has no account, no chat, no typed messages and no location
+      access. Online play is optional and is described below.</li>
     <li>Ads are shown through Google AdMob configured for child-directed
       treatment and users under the age of consent: ads are not personalized,
       the maximum ad content rating is General (G), and interest-based
@@ -86,6 +90,34 @@
       Parents can use Google Play parental controls to restrict purchases.</li>
     <li>Game progress is stored only on the device and is deleted when the
       app data is cleared or the app is uninstalled.</li>
+  </ul>
+
+  <h2 id="cubemate-online">Cubemate online play</h2>
+  <p>
+    Under 2 Players &rarr; Online, a player can play a friend with a six-digit
+    code, play a quick match with someone new, or watch a game. The rest of
+    Cubemate works without it.
+  </p>
+  <ul>
+    <li><strong>What is sent:</strong> only what the match needs: game moves
+      (and game actions such as the chosen team, giving up, asking for a
+      rematch or leaving), the six fixed emoji reactions, the room code, and a
+      random seat token made for that room. These go over an encrypted
+      connection to our game server on Cloudflare
+      (<code>cubemate-online.yachad-api.workers.dev</code>). Like any internet
+      server, Cloudflare handles the device's IP address to carry the
+      connection; the game does not store it or use it to identify
+      players.</li>
+    <li><strong>What others see:</strong> players appear only as a team name,
+      with a number in quick matches. There is no chat, no typed text between
+      players, no account and no personal data.</li>
+    <li><strong>Watching:</strong> others may watch a quick match, or any room
+      whose code they have. A friend's room is never listed publicly.</li>
+    <li><strong>Deletion:</strong> a room deletes itself after an hour if
+      nobody joins, or after a day without a move.</li>
+    <li><strong>Use:</strong> the data is used only to run the match. It is not
+      used for advertising or profiling and is not sold. Cloudflare processes
+      it on our behalf as our hosting provider.</li>
   </ul>
   <p>
     Parents or guardians who have questions, or who believe a child has
