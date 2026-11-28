@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 28, 2026</p>
+  <p>Last updated: November 29, 2026</p>
   <p>
     This policy applies to the Stackline games published by Pilotx
     (including Prism, Rift, and related titles under the
@@ -36,8 +36,9 @@
   <p>
     These are offline-first casual games. Progress, coins, themes, and settings
     are stored locally on your device. There is no account and no sign-in. The
-    only online play is in Cubemate, described under
-    <a href="#cubemate-online">Cubemate online play</a>.
+    only online play is in Cubemate and Floe, described under
+    <a href="#cubemate-online">Cubemate online play</a> and
+    <a href="#floe-online">Floe online play</a>.
   </p>
 
   <h2>Advertising</h2>
@@ -60,8 +61,9 @@
 
   <h2>Data we do not collect ourselves</h2>
   <p>
-    We do not operate our own analytics backend for these games. The one
-    game server we run, for Cubemate online play, is used only to run matches.
+    We do not operate our own analytics backend for these games. The game
+    servers we run, for Cubemate and Floe online play, are used only to run
+    matches and, in Floe, to rank players.
     We do not sell personal information. Game saves stay on the device unless you
     back up your device with a third-party service you choose.
   </p>
@@ -124,6 +126,51 @@
     provided personal information, can contact pilotxpil@gmail.com and we will
     act on the request.
   </p>
+
+  <h2 id="floe-online">Floe online play</h2>
+  <p>
+    Floe (app.stackline.floe) is for players age 13 and up. It can be played
+    offline against bots; online, a player can join a ranked quick match with
+    other players, or make or join a friends' room with a six-digit code or an
+    invite link. The same server also offers Floe in a web browser for people
+    who open an invite link; the browser version has no ads and no purchases.
+  </p>
+  <ul>
+    <li><strong>The game ID:</strong> the first time a player goes online, the
+      app makes a random game ID and a secret key, kept on the device. There is
+      no sign-up, no password, no email and no name typed by anyone: the
+      server gives the player a name made of an animal and a number (for
+      example &ldquo;Puffin 271&rdquo;).</li>
+    <li><strong>What is sent:</strong> only what the match needs: the aim for
+      each turn (and game actions such as the chosen penguin, adding bots,
+      starting or leaving), the six fixed emoji reactions, the room code, a
+      random seat token for that room, and for quick matches the game ID and
+      its key. These go over an encrypted connection to our game server on
+      Cloudflare (<code>floe-online.yachad-api.workers.dev</code>). Like any
+      internet server, Cloudflare handles the device's IP address to carry the
+      connection; the game does not store it or use it to identify
+      players.</li>
+    <li><strong>What is kept:</strong> for each game ID, its animal-and-number
+      name, its rating and rank in each six-week season, its number of matches
+      and wins, the results of its ranked matches, and the game IDs of the
+      players it recently met (to show &ldquo;played lately&rdquo;). A
+      friends' room deletes itself after a day without play, and a quick-match
+      room ten minutes after its match.</li>
+    <li><strong>What others see:</strong> players appear as their
+      animal-and-number name, their colour on the ice and their rank. The
+      leaderboard lists the best ranked players of the season by those names.
+      There is no chat and no typed text between players. A friends' room is
+      never listed publicly.</li>
+    <li><strong>Use:</strong> the data is used only to run matches, pair
+      players of similar skill, rank them and show the leaderboard. It is not
+      used for advertising or profiling and is not sold. Cloudflare processes
+      it on our behalf as our hosting provider.</li>
+    <li><strong>Deletion:</strong> clearing the app's data or uninstalling it
+      removes the game ID from the device. To have a game ID's ratings and
+      match results deleted from the server, email
+      <a href="mailto:pilotxpil@gmail.com">pilotxpil@gmail.com</a> with the
+      player's name shown in the game, and we will delete them.</li>
+  </ul>
 
   <h2>Your choices</h2>
   <ul>
