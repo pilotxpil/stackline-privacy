@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-11-29T05:47:38.639Z",
+  "updated": "2026-11-29T23:53:38.912Z",
   "featured": "vesper",
   "until": "2026-12-06",
   "campaign": "push-vesper-2026-11-23",
@@ -94,6 +94,12 @@
       "title": "Floe",
       "accent": "#ff5a5f",
       "tagline": "Slide. Shove. Last penguin standing."
+    },
+    {
+      "id": "nimbus",
+      "title": "Nimbus",
+      "accent": "#ffd166",
+      "tagline": "Grow an island. Rule the sky."
     }
   ]
 }
