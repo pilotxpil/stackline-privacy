@@ -215,6 +215,11 @@
       sign-up, no password, no email and no name typed by anyone: the server
       gives the player a name made of a bird and a number (for example
       &ldquo;Kestrel 214&rdquo;).</li>
+    <li><strong>The recovery code (optional):</strong> in the settings, a
+      player can ask for a code of 16 random digits. Typed on another phone,
+      it brings the same island back, and that phone gets a key of its own.
+      Asking for a new code cancels the old one. Anyone who has the code can
+      play the island, so players should keep it to themselves.</li>
     <li><strong>What is sent:</strong> only what the game needs: the chosen
       people and night-watch hour when joining a world, then each command
       (building, training, sending a fleet, alliance actions such as joining
@@ -224,11 +229,14 @@
       (<code>nimbus-online.yachad-api.workers.dev</code>). Like any internet
       server, Cloudflare handles the device's IP address to carry the
       connection; the game does not store it or use it to identify
-      players.</li>
+      players. When a recovery code is typed, our server counts the tries from
+      that address for a minute, in memory only, to stop anyone guessing
+      codes.</li>
     <li><strong>What is kept:</strong> for each game ID, the world it plays in
       and its part of that world: its islands, buildings, troops and fleets,
-      its alliance, its night-watch hour and its latest battle reports. A
-      world, with everything in it, deletes itself a week after it ends.</li>
+      its alliance, its night-watch hour and its latest reports of battles and
+      spy flights. Each phone's key and the recovery code are kept only as
+      hashes (one-way scrambled forms). A world, with everything in it, deletes itself a week after it ends.</li>
     <li><strong>What others see:</strong> on the world's map, players appear by
       their bird-and-number name, with their islands, score and alliance.
       Alliance names are made from fixed word lists. Allies can mark the map
@@ -238,9 +246,18 @@
     <li><strong>Use:</strong> the data is used only to run the world. It is not
       used for advertising or profiling and is not sold. Cloudflare processes it
       on our behalf as our hosting provider.</li>
-    <li><strong>Deletion:</strong> clearing the app's data or uninstalling it
-      removes the game ID from the device. To have a game ID's islands and
-      reports deleted from the server sooner, email
+    <li><strong>Notifications:</strong> with the player's permission, the app
+      can say when a build is done, a fleet arrives or an attack it knows of
+      is about to land. The phone itself plans these when the player leaves
+      the game; nothing is sent to a server for them. Each kind can be turned
+      off in the settings.</li>
+    <li><strong>Deletion:</strong> &ldquo;Delete my account&rdquo; in the
+      game's settings deletes the game ID, its phones' keys, its recovery code
+      and its reports from the server at once. The island stays in its world
+      as a computer-run kingdom under a new name, until that world is
+      deleted. Clearing the app's data or uninstalling it, by itself, removes
+      the game ID only from that phone. To have it deleted from the server
+      without the app, email
       <a href="mailto:pilotxpil@gmail.com">pilotxpil@gmail.com</a> with the
       player's name shown in the game, and we will delete them.</li>
   </ul>
