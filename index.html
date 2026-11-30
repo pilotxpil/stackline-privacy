@@ -36,7 +36,8 @@
   <p>
     Most of these are offline-first casual games. Progress, coins, themes, and
     settings are stored locally on your device. There is no account and no
-    sign-in. The only online play is in Cubemate, Floe and Nimbus, described under
+    sign-in, except that in Nimbus a player may choose to save their island
+    with Google sign-in. The only online play is in Cubemate, Floe and Nimbus, described under
     <a href="#cubemate-online">Cubemate online play</a>,
     <a href="#floe-online">Floe online play</a> and
     <a href="#nimbus-online">Nimbus online play</a>.
@@ -223,6 +224,18 @@
       it brings the same island back, and that phone gets a key of its own.
       Asking for a new code cancels the old one. Anyone who has the code can
       play the island, so players should keep it to themselves.</li>
+    <li><strong>Google sign-in (optional, Android):</strong> a player can
+      choose &ldquo;Continue with Google&rdquo; to save their island to a
+      Google account and get it back on another phone. Google shows its own
+      account picker and gives the app a sign-in token, which the app sends to
+      our server over an encrypted connection. The token holds Google's number
+      for that account, and also the name, email address and link to the
+      profile picture on it. Our server checks the token, uses only the
+      number, and forgets the token at once: it never stores the name, the
+      email or the picture. It keeps a hash of the number (a one-way scrambled
+      form) beside the game ID, only to recognise that Google account the next
+      time. The game gets no access to anything else in the Google
+      account.</li>
     <li><strong>What is sent:</strong> only what the game needs: the chosen
       people and night-watch hour when joining a world, then each command
       (building, training, sending a fleet, alliance actions such as joining
@@ -238,8 +251,10 @@
     <li><strong>What is kept:</strong> for each game ID, the world it plays in
       and its part of that world: its islands, buildings, troops and fleets,
       its alliance, its night-watch hour and its latest reports of battles and
-      spy flights. Each phone's key and the recovery code are kept only as
-      hashes (one-way scrambled forms). A world, with everything in it, deletes itself a week after it ends.</li>
+      spy flights. Each phone's key, the recovery code and Google's number for a saved
+      account are kept only as hashes (one-way scrambled forms). While attack
+      alerts are on, we also keep each phone's alert address and the
+      language of its alerts. A world, with everything in it, deletes itself a week after it ends.</li>
     <li><strong>What others see:</strong> on the world's map, players appear by
       their bird-and-number name, with their islands, score and alliance.
       Alliance names are made from fixed word lists. Allies can mark the map
@@ -249,14 +264,29 @@
     <li><strong>Use:</strong> the data is used only to run the world. It is not
       used for advertising or profiling and is not sold. Cloudflare processes it
       on our behalf as our hosting provider.</li>
-    <li><strong>Notifications:</strong> with the player's permission, the app
-      can say when a build is done, a fleet arrives or an attack it knows of
-      is about to land. The phone itself plans these when the player leaves
-      the game; nothing is sent to a server for them. Each kind can be turned
-      off in the settings.</li>
+    <li><strong>Notifications the phone plans:</strong> with the player's
+      permission, the app can say when a build is done, a fleet arrives or an
+      attack it knows of is about to land. The phone itself plans these when
+      the player leaves the game; nothing is sent to a server for them. Each
+      kind can be turned off in the settings.</li>
+    <li><strong>Attack alerts from the server (Android):</strong> while
+      notifications are allowed and &ldquo;Attacks on you&rdquo; is on, our
+      server can also tell a player who is away about a new attack or a
+      battle. For this, the app gets an address for that phone from Google's
+      Firebase Cloud Messaging (a random token, with a Firebase installation
+      ID) and sends it to our server, with the language of the game. The
+      alerts are sent through Firebase, which processes them on our behalf;
+      Firebase also receives technical details such as the app version and the
+      phone's model and system version. The address is used for nothing else.
+      When the player turns the switch off, or opens the game with
+      notifications no longer allowed, the app cancels the address and tells
+      our server to delete it. We also delete it once Firebase reports that it
+      no longer works (after the app is uninstalled, for example). Nimbus does
+      not use Google Analytics.</li>
     <li><strong>Deletion:</strong> &ldquo;Delete my account&rdquo; in the
-      game's settings deletes the game ID, its phones' keys, its recovery code
-      and its reports from the server at once. The island stays in its world
+      game's settings deletes the game ID, its phones' keys, its recovery code,
+      its link to a Google account, its phones' alert addresses and its reports
+      from the server at once. The island stays in its world
       as a computer-run kingdom under a new name, until that world is
       deleted. Clearing the app's data or uninstalling it, by itself, removes
       the game ID only from that phone. To have it deleted from the server
