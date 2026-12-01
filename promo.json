@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-11-29T23:53:38.912Z",
+  "updated": "2026-12-01T18:39:28.761Z",
   "featured": "vesper",
   "until": "2026-12-06",
   "campaign": "push-vesper-2026-11-23",
@@ -10,18 +10,6 @@
       "title": "Crypt",
       "accent": "#a78bfa",
       "tagline": "Room by room clear"
-    },
-    {
-      "id": "prism",
-      "title": "Prism",
-      "accent": "#fbbf24",
-      "tagline": "Place the light"
-    },
-    {
-      "id": "rift",
-      "title": "Rift",
-      "accent": "#fb7185",
-      "tagline": "Split the path"
     },
     {
       "id": "asp",
