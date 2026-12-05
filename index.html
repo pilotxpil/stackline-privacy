@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 2, 2026</p>
+  <p>Last updated: December 5, 2026</p>
   <p>
     This policy applies to the Stackline games published by Pilotx
     (including Prism, Rift, and related titles under the
@@ -94,11 +94,14 @@
 
   <h2>Data we do not collect ourselves</h2>
   <p>
-    We do not operate our own analytics backend for these games. Vesper uses
+    Apart from the totals Nimbus's server counts (described under
+    <a href="#nimbus-online">Nimbus online play</a>), we do not operate our
+    own analytics for these games. Vesper uses
     Google Analytics for Firebase, described under
     <a href="#vesper-analytics">Analytics in Vesper</a>. The game
     servers we run, for Cubemate, Floe and Nimbus online play, are used only to
-    run matches and worlds and, in Floe, to rank players.
+    run matches and worlds, in Floe to rank players, and in Nimbus also to
+    count how many new players come back.
     We do not sell personal information. Game saves stay on the device unless you
     back up your device with a third-party service you choose.
   </p>
@@ -263,16 +266,24 @@
       with a purchase is kept only as the look being worn). Each phone's key, the recovery code and Google's number for a saved
       account are kept only as hashes (one-way scrambled forms). While attack
       alerts are on, we also keep each phone's alert address and the
-      language of its alerts. A world, with everything in it, deletes itself a week after it ends.</li>
+      language of its alerts. A world, with everything in it, deletes itself a week after it ends.
+      When a world ends, we keep with the game ID how it ended for that
+      player (their place, their alliance's place and the medal it earned)
+      until the account is deleted. We also keep when the game ID last opened
+      the game and, for each day, how many of that day's new players opened it
+      again on each later day: totals only, never a list of anyone's
+      days.</li>
     <li><strong>What others see:</strong> on the world's map, players appear by
       their bird-and-number name, with their islands, score and alliance, and
       the look they wear: the style of their islands, and the paint and
-      contrails of their aircraft. Alliance names are made from fixed word lists. Allies can mark the map
+      contrails of their aircraft. A player's best medal from an earlier world
+      shows beside their name. Alliance names are made from fixed word lists. Allies can mark the map
       with six fixed signs. There is no chat and no typed text between players.
       Some kingdoms in every world are run by the computer and are shown as
       such.</li>
-    <li><strong>Use:</strong> the data is used only to run the world. It is not
-      used for advertising or profiling and is not sold. Cloudflare processes it
+    <li><strong>Use:</strong> the data is used to run the world, and the last
+      visit and the daily totals above only to see how many players come back.
+      It is not used for advertising or profiling and is not sold. Cloudflare processes it
       on our behalf as our hosting provider.</li>
     <li><strong>Notifications the phone plans:</strong> with the player's
       permission, the app can say when a build is done, a fleet arrives or an
@@ -295,8 +306,9 @@
       not use Google Analytics.</li>
     <li><strong>Deletion:</strong> &ldquo;Delete my account&rdquo; in the
       game's settings deletes the game ID, its phones' keys, its recovery code,
-      its link to a Google account, its phones' alert addresses, its looks and
-      its reports from the server at once. The coins and looks kept on a phone
+      its link to a Google account, its phones' alert addresses, its looks,
+      its results from finished worlds, its last visit and its reports from
+      the server at once. The coins and looks kept on a phone
       stay on it until the app's data is cleared or the app is uninstalled;
       playing again on that phone saves its looks with the new game ID. The
       island stays in its world
