@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-01T18:39:28.761Z",
+  "updated": "2026-12-06T19:52:48.440Z",
   "featured": "vesper",
   "until": "2026-12-06",
   "campaign": "push-vesper-2026-11-23",
@@ -88,6 +88,12 @@
       "title": "Nimbus",
       "accent": "#ffd166",
       "tagline": "Grow an island. Rule the sky."
+    },
+    {
+      "id": "tetrarch",
+      "title": "Tetrarch",
+      "accent": "#f0cd7a",
+      "tagline": "Chess for four. One board, four kings."
     }
   ]
 }
