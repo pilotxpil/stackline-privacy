@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updated": "2026-12-06T19:52:48.440Z",
-  "featured": "vesper",
-  "until": "2026-12-06",
-  "campaign": "push-vesper-2026-11-23",
+  "updated": "2026-12-07T07:09:44.424Z",
+  "featured": null,
+  "until": null,
+  "campaign": null,
   "games": [
     {
       "id": "crypt",
