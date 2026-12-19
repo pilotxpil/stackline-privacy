@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 9, 2026</p>
+  <p>Last updated: December 19, 2026</p>
   <p>
     This policy applies to the Stackline games published by Pilotx
     (including Prism, Rift, and related titles under the
@@ -352,20 +352,28 @@
       over an encrypted connection to Google's Firebase Realtime Database in
       the European Union (Belgium). Like any internet server, Firebase handles
       the device's IP address to carry the connection; the game does not store
-      it or use it to identify players.</li>
+      it or use it to identify players. When a quick match ends, the app sends
+      the table's ID to our ladder server, over an encrypted connection to
+      Cloudflare, which reads the table's record from the database to rate the
+      game.</li>
     <li><strong>What is kept:</strong> the record of each table: the nicknames
-      and random IDs of its players, its moves and its reactions. The game
-      keeps no ratings, no friends list and no history per player.</li>
+      and random IDs of its players, its moves and its reactions. Quick matches
+      are ranked: for each random ID, our ladder server keeps a rating, the
+      number of rated games and wins this season, and the nickname last played
+      under. Tables with a private code are never rated. The game keeps no
+      friends list.</li>
     <li><strong>What others see:</strong> the other players at the same table
       see a player's nickname, colour, moves and emoji reactions. There is no
       chat and no typed text between players. A private table is never
-      listed publicly.</li>
+      listed publicly. Each season's 50 best-ranked players are listed in the
+      game with their nickname, rank and points, and players at a quick match
+      see each other's ranks.</li>
     <li><strong>Use:</strong> the data is used only to run the games. It is not
-      used for advertising or profiling and is not sold. Google processes it on
-      our behalf as our hosting provider.</li>
+      used for advertising or profiling and is not sold. Google and Cloudflare
+      process it on our behalf as our hosting providers.</li>
     <li><strong>Deletion:</strong> clearing the app's data or uninstalling it
       removes the random ID and the nickname from the device. To have the
-      records of tables you played at deleted from the server, email
+      records of tables you played at, or your rating, deleted from the server, email
       <a href="mailto:pilotxpil@gmail.com">pilotxpil@gmail.com</a> with the
       nickname you used and roughly when you played.</li>
   </ul>
