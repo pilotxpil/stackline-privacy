@@ -37,7 +37,8 @@
     Most of these are offline-first casual games. Progress, coins, themes, and
     settings are stored locally on your device. There is no account and no
     sign-in, except that in Nimbus a player may choose to save their island
-    with Google sign-in. The only online play is in Cubemate, Floe, Nimbus and Tetrarch, described under
+    with Google sign-in. The only online play is in Antipode, Cubemate, Floe, Nimbus and Tetrarch, described under
+    <a href="#antipode-online">Antipode online play</a>,
     <a href="#cubemate-online">Cubemate online play</a>,
     <a href="#floe-online">Floe online play</a>,
     <a href="#nimbus-online">Nimbus online play</a> and
@@ -100,7 +101,7 @@
     own analytics for these games. Vesper uses
     Google Analytics for Firebase, described under
     <a href="#vesper-analytics">Analytics in Vesper</a>. The game
-    servers we run, for Cubemate, Floe and Nimbus online play, are used only to
+    servers we run, for Antipode, Cubemate, Floe and Nimbus online play, are used only to
     run matches and worlds, in Floe to rank players, and in Nimbus also to
     count how many new players come back.
     We do not sell personal information. Game saves stay on the device unless you
@@ -376,6 +377,42 @@
       records of tables you played at, or your rating, deleted from the server, email
       <a href="mailto:pilotxpil@gmail.com">pilotxpil@gmail.com</a> with the
       nickname you used and roughly when you played.</li>
+  </ul>
+
+  <h2 id="antipode-online">Antipode online play</h2>
+  <p>
+    Antipode (app.stackline.antipode) is a shooter on a tiny planet, for players
+    age 13 and up. It can be played offline against bots; online, a player can
+    join a quick match with other players, or make or join a friends' world with
+    a four-digit code.
+  </p>
+  <ul>
+    <li><strong>The name:</strong> there is no account, no sign-in and no
+      player ID. The game gives each player a name made of a word from a fixed
+      list and a number (for example &ldquo;Otter 214&rdquo;). Names are never
+      typed.</li>
+    <li><strong>What is sent:</strong> only what the match needs: that name,
+      the suit the player wears, the code of a friends' world, and the player's
+      moves (running, turning, jumping, catching and firing). These go over an
+      encrypted connection to our game server on Cloudflare
+      (<code>antipode-online.yachad-api.workers.dev</code>). Like any internet
+      server, Cloudflare handles the device's IP address to carry the
+      connection; the game does not store it or use it to identify
+      players.</li>
+    <li><strong>What is kept:</strong> nothing about any player. A world exists
+      only in the server's memory while someone is playing in it, and is gone
+      when the last player leaves. The server keeps only one total for the day,
+      how long worlds were open and how many messages they handled, so as not to
+      go over its daily limit.</li>
+    <li><strong>What others see:</strong> the other players in the same world
+      see a player's name, suit, moves and score. There is no chat and no typed
+      text between players. A friends' world is never listed publicly.</li>
+    <li><strong>Use:</strong> the data is used only to run the match. It is not
+      used for advertising or profiling and is not sold. Cloudflare processes it
+      on our behalf as our hosting provider.</li>
+    <li><strong>Deletion:</strong> there is nothing to delete on the server.
+      Clearing the app's data or uninstalling it removes the name and the
+      game's progress from the device.</li>
   </ul>
 
   <h2 id="outsize-online">Outsize online play</h2>
