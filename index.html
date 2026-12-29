@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 28, 2026</p>
+  <p>Last updated: December 30, 2026</p>
   <p>
     This policy applies to the Stackline games published by Pilotx
     (including Prism, Rift, and related titles under the
@@ -37,9 +37,10 @@
     Most of these are offline-first casual games. Progress, coins, themes, and
     settings are stored locally on your device. There is no account and no
     sign-in, except that in Nimbus a player may choose to save their island
-    with Google sign-in. The only online play is in Antipode, Cubemate, Floe, Nimbus,
+    with Google sign-in. The only online play is in Antipode, Backblast, Cubemate, Floe, Nimbus,
     Outsize, Tetrarch and Tugaroo, described under
     <a href="#antipode-online">Antipode online play</a>,
+    <a href="#backblast-online">Backblast online play</a>,
     <a href="#cubemate-online">Cubemate online play</a>,
     <a href="#floe-online">Floe online play</a>,
     <a href="#nimbus-online">Nimbus online play</a>,
@@ -104,7 +105,7 @@
     own analytics for these games. Vesper uses
     Google Analytics for Firebase, described under
     <a href="#vesper-analytics">Analytics in Vesper</a>. The game
-    servers we run, for Antipode, Cubemate, Floe, Nimbus, Outsize and Tugaroo online play, are used only to
+    servers we run, for Antipode, Backblast, Cubemate, Floe, Nimbus, Outsize and Tugaroo online play, are used only to
     run matches and worlds, in Floe to rank players, and in Nimbus also to
     count how many new players come back.
     We do not sell personal information. Game saves stay on the device unless you
@@ -424,6 +425,41 @@
     <li><strong>Deletion:</strong> there is nothing to delete on the server.
       Clearing the app's data or uninstalling it removes the name and the
       game's progress from the device.</li>
+  </ul>
+
+  <h2 id="backblast-online">Backblast online play</h2>
+  <p>
+    Backblast (app.stackline.backblast) is a battle game with machines for
+    soldiers, for players age 13 and up. It can be played offline: the story,
+    and battles against bots. Online, a player can join a quick match with other
+    players, or make or join a friends&rsquo; battle with a six-digit code. Bots
+    fill any empty seat.
+  </p>
+  <ul>
+    <li><strong>The name:</strong> there is no account, no sign-in and no
+      player ID. The game gives each player a name made of a word from a fixed
+      list and a number. Names are never typed.</li>
+    <li><strong>What is sent:</strong> only what the battle needs: that name,
+      the look, weapons and gear the player chose, the code of a friends&rsquo;
+      battle, the vote for the next place, and the player&rsquo;s moves
+      (walking, turning, aiming, firing, driving). These go over an encrypted
+      connection to our game server on Cloudflare
+      (<code>backblast-online.yachad-api.workers.dev</code>). Like any internet
+      server, Cloudflare handles the device&rsquo;s IP address to carry the
+      connection; the game does not store it or use it to identify
+      players.</li>
+    <li><strong>What is kept:</strong> nothing about any player. A battle, with
+      its points, exists only in the server&rsquo;s memory while it runs. The
+      server keeps only totals for the day, how long battles were open and how
+      many messages they handled, so as not to go over its daily limit. A
+      player&rsquo;s own statistics and progress stay on the device.</li>
+    <li><strong>What others see:</strong> the other players in the same battle
+      see the name, the look, the points and the moves. There is no chat and no
+      typed text between players, and a friends&rsquo; battle is never
+      listed.</li>
+    <li><strong>Use:</strong> the data is used only to run the battle. It is not
+      used for advertising or profiling and is not sold. Cloudflare processes
+      it on our behalf as our hosting provider.</li>
   </ul>
 
   <h2 id="outsize-online">Outsize online play</h2>
