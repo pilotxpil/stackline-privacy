@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-25T07:04:11.966Z",
+  "updated": "2026-12-29T05:51:52.694Z",
   "featured": "tetrarch",
   "until": "2027-01-06",
   "campaign": "push-tetrarch-2026-12-17",
@@ -100,6 +100,12 @@
       "title": "Pomelo",
       "accent": "#ffc83d",
       "tagline": "A tiny capybara. A quiet garden."
+    },
+    {
+      "id": "tugaroo",
+      "title": "Tugaroo",
+      "accent": "#ffc62e",
+      "tagline": "Five runners. One elastic cord."
     }
   ]
 }
