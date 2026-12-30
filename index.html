@@ -100,14 +100,15 @@
 
   <h2>Data we do not collect ourselves</h2>
   <p>
-    Apart from the totals Nimbus's server counts (described under
-    <a href="#nimbus-online">Nimbus online play</a>), we do not operate our
+    Apart from the totals the servers of Nimbus and Backblast count (described under
+    <a href="#nimbus-online">Nimbus online play</a> and
+    <a href="#backblast-online">Backblast online play</a>), we do not operate our
     own analytics for these games. Vesper uses
     Google Analytics for Firebase, described under
     <a href="#vesper-analytics">Analytics in Vesper</a>. The game
     servers we run, for Antipode, Backblast, Cubemate, Floe, Nimbus, Outsize and Tugaroo online play, are used only to
-    run matches and worlds, in Floe to rank players, and in Nimbus also to
-    count how many new players come back.
+    run matches and worlds, in Floe to rank players, in Nimbus also to
+    count how many new players come back, and in Backblast to count how far players get.
     We do not sell personal information. Game saves stay on the device unless you
     back up your device with a third-party service you choose.
   </p>
@@ -448,17 +449,27 @@
       server, Cloudflare handles the device&rsquo;s IP address to carry the
       connection; the game does not store it or use it to identify
       players.</li>
-    <li><strong>What is kept:</strong> nothing about any player. A battle, with
+    <li><strong>What is kept:</strong> nothing that belongs to any player. A battle, with
       its points, exists only in the server&rsquo;s memory while it runs. The
-      server keeps only totals for the day, how long battles were open and how
+      server keeps only the counts described below and totals for the day, how long battles were open and how
       many messages they handled, so as not to go over its daily limit. A
       player&rsquo;s own statistics and progress stay on the device.</li>
     <li><strong>What others see:</strong> the other players in the same battle
       see the name, the look, the points and the moves. There is no chat and no
       typed text between players, and a friends&rsquo; battle is never
       listed.</li>
-    <li><strong>Use:</strong> the data is used only to run the battle. It is not
-      used for advertising or profiling and is not sold. Cloudflare processes
+    <li><strong>Counts:</strong> to learn where the game is too hard or too slow,
+      the game also tells our server, once for each step, that one more player
+      has reached it: opening the game again on a later day, a part of a
+      mission, a number of battles, a first quick match, and roughly how many
+      pictures a second the device draws. With it goes the day the game was
+      first opened (or, for a device that already had the game, first counted).
+      No name and no ID of any kind is sent, and the server keeps only sums, so
+      they cannot be linked to a player or a device. The switch &ldquo;Help
+      improve the game&rdquo; in the settings turns this off.</li>
+    <li><strong>Use:</strong> the data is used only to run the battle, and the
+      counts only to improve the game. Neither is
+      used for advertising or profiling, and neither is sold. Cloudflare processes
       it on our behalf as our hosting provider.</li>
   </ul>
 
